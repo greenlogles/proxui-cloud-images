@@ -69,7 +69,7 @@ jobs:
       - name: Download Fedora 42
         run: |
           curl -L -o images/fedora-42-amd64-orig.qcow2 \
-            https://ftp2.osuosl.org/pub/fedora/linux/releases/42/Cloud/x86_64/images/Fedora-Cloud-Base-Generic-42-1.1.x86_64.qcow2
+            https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/42/Cloud/x86_64/images/Fedora-Cloud-Base-Generic-42-1.1.x86_64.qcow2
 
       - name: Download FreeBSD 15.0 UFS
         run: |
