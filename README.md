@@ -12,6 +12,7 @@ Automated builds of cloud-init ready qcow2 images optimized for Proxmox VE. Used
 | debian-13-trixie-amd64.qcow2 | Debian 13 |
 | rocky-10-amd64.qcow2 | Rocky Linux 10 (LVM) |
 | rocky-9-amd64.qcow2 | Rocky Linux 9 |
+| fedora-44-amd64.qcow2 | Fedora 44 |
 | fedora-43-amd64.qcow2 | Fedora 43 |
 | fedora-42-amd64.qcow2 | Fedora 42 |
 | freebsd-15.0-ufs-amd64.qcow2 | FreeBSD 15.0 (UFS) |

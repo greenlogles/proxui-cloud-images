@@ -27,6 +27,10 @@
         "name": "Rocky Linux 9 (proxui mirror)",
         "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/rocky-9-amd64.qcow2"
     },
+    "fedora-44": {
+        "name": "Fedora 44 (proxui mirror)",
+        "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/fedora-44-amd64.qcow2"
+    },
     "fedora-43": {
         "name": "Fedora 43 (proxui mirror)",
         "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/fedora-43-amd64.qcow2"

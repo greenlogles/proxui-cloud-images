@@ -61,6 +61,11 @@ jobs:
           curl -L -o images/rocky-9-amd64-orig.qcow2 \
             https://download.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2
 
+      - name: Download Fedora 44
+        run: |
+          curl -L -o images/fedora-44-amd64-orig.qcow2 \
+            https://ftp2.osuosl.org/pub/fedora/linux/releases/44/Cloud/x86_64/images/Fedora-Cloud-Base-Generic-44-1.7.x86_64.qcow2
+
       - name: Download Fedora 43
         run: |
           curl -L -o images/fedora-43-amd64-orig.qcow2 \
@@ -130,6 +135,13 @@ jobs:
             images/rocky-9-amd64.qcow2
           rm images/rocky-9-amd64-orig.qcow2
 
+      - name: Convert Fedora 44 to compressed qcow2
+        run: |
+          qemu-img convert -c -f qcow2 -O qcow2 \
+            images/fedora-44-amd64-orig.qcow2 \
+            images/fedora-44-amd64.qcow2
+          rm images/fedora-44-amd64-orig.qcow2
+
       - name: Convert Fedora 43 to compressed qcow2
         run: |
           qemu-img convert -c -f qcow2 -O qcow2 \
@@ -177,6 +189,7 @@ jobs:
           echo "| debian-13-trixie-amd64.qcow2 | Debian 13 (Trixie) |" >> ../RELEASE_NOTES.md
           echo "| rocky-10-amd64.qcow2 | Rocky Linux 10 (LVM) |" >> ../RELEASE_NOTES.md
           echo "| rocky-9-amd64.qcow2 | Rocky Linux 9 |" >> ../RELEASE_NOTES.md
+          echo "| fedora-44-amd64.qcow2 | Fedora 44 |" >> ../RELEASE_NOTES.md
           echo "| fedora-43-amd64.qcow2 | Fedora 43 |" >> ../RELEASE_NOTES.md
           echo "| fedora-42-amd64.qcow2 | Fedora 42 |" >> ../RELEASE_NOTES.md
           echo "| freebsd-15.0-ufs-amd64.qcow2 | FreeBSD 15.0-RELEASE (UFS) |" >> ../RELEASE_NOTES.md
