@@ -39,8 +39,8 @@
         "name": "Fedora 42 (proxui mirror)",
         "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/fedora-42-amd64.qcow2"
     },
-    "freebsd-15.0": {
-        "name": "FreeBSD 15.0-RELEASE UFS (proxui mirror)",
-        "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/freebsd-15.0-ufs-amd64.qcow2"
+    "freebsd-15.2": {
+        "name": "FreeBSD 15.2-RELEASE UFS (proxui mirror)",
+        "url": "https://github.com/greenlogles/proxui-cloud-images/releases/latest/download/freebsd-15.2-ufs-amd64.qcow2"
     }
 }
