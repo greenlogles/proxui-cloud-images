@@ -15,7 +15,7 @@ Automated builds of cloud-init ready qcow2 images optimized for Proxmox VE. Used
 | fedora-44-amd64.qcow2 | Fedora 44 |
 | fedora-43-amd64.qcow2 | Fedora 43 |
 | fedora-42-amd64.qcow2 | Fedora 42 |
-| freebsd-15.0-ufs-amd64.qcow2 | FreeBSD 15.0 (UFS) |
+| freebsd-15.2-ufs-amd64.qcow2 | FreeBSD 15.2 (UFS) |
 
 ## Compression
 
